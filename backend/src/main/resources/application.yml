@@ -13,3 +13,9 @@ spring:
       ddl-auto: validate
     # Load everything a response needs inside the service, not while writing JSON.
     open-in-view: false
+server:
+  servlet:
+    session:
+      cookie:
+        # Other websites can't make the browser send the login cookie with a POST.
+        same-site: lax
